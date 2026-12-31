@@ -54,7 +54,7 @@ python -B compare.py 29 --pdf A-baseline.pdf C-returned.pdf
 
 To verify the swap yourself, open A and C side by side. Match A29 to C31 and A31 to C29. Pages 30 and 32 should stay blank. The script above reports positions, so the swap needs that extra check.
 
-For a second implementation, [download the practice kit](https://pyoji.com/tools/revision-lab-kit), extract it and inspect `verify_examples.py`. Run `python -B verify_examples.py` in its folder with PyMuPDF installed. It checks the swapped pages in grayscale and verifies the numbers below. You can also [compare the PDFs in a browser](https://pyoji.com/tools/compare-kdp-pdfs#revision-lab). Keep A as the approved file when you check the next return.
+For a second implementation, [download the practice kit](https://pyoji.com/tools/revision-lab-kit), extract it and inspect `verify_examples.py`. Run `python -B verify_examples.py` in its folder with PyMuPDF installed. It checks the swapped pages in grayscale and verifies the numbers below. You can also [compare the PDFs in a browser](https://pyoji.com/tools/compare-kdp-pdfs?utm_source=github#revision-lab). Keep A as the approved file when you check the next return.
 
 ## If a new drawing adds two pages
 
