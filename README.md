@@ -83,3 +83,15 @@ The cover grows by just 0.004504 inches. The minimum inside margin grows by 0.12
 The [Pyoji cover calculator](https://pyoji.com/tools/kdp-cover-mismatch) is a free, proprietary web app. You can compare two editions and download an SVG guide in your browser without an account or purchase. To reproduce the table, choose **73 to 74 drawings** and keep the four opening pages.
 
 The [offline kit](https://pyoji.com/print-study/pyoji-revision-kit.zip) includes the shared calculation module, `print-specs.mjs`. The web app itself has no published open-source license. This repository contains the separate PDF comparison exercise.
+
+## Same cover width, 50 drawings on different pages
+
+I make Pyoji. Run this second arithmetic exercise without uploading any artwork.
+
+```sh
+python -B layout_104.py > pages.csv
+```
+
+Remove the four opening pages and append two drawings. Both layouts have 104 pages, including a blank reverse for every drawing. The CSV has 50 moved rows and two inserted rows. Look for `13,29,25,26,moved`. An instruction to edit page 29 now points to drawing 15. Agree on the drawing number and its **new** page before requesting the change.
+
+[Try the same four edits in the browser](https://pyoji.com/guides/kdp-coloring-book-cover-changes?utm_source=github). The map predicts positions. A swap in the returned PDF requires the separate pixel check above. Keep file names and artwork out of the correction brief.
