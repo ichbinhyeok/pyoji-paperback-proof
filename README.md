@@ -34,6 +34,17 @@ Check this independently in a PDF viewer. Open both files side by side at physic
 
 The script compares visible page geometry, rotation and default RGB renderings at 72 dpi. Small marks, metadata changes and print problems may escape detection. A matching list cannot confirm that the artist made the requested edit. Inspect each change and the physical proof before approving a revision.
 
+<details>
+<summary>Which drawing belongs on each page? Check your answer and write a correction.</summary>
+
+Match original page 29 to returned page 31, then original page 31 to returned page 29. Both pairs match. The illustrator swapped drawings 13 and 14. Restoring the order alone would still leave the requested edit undone.
+
+> Please put the corrected drawing 13 on page 29 and restore drawing 14 on page 31. Keep pages 30 and 32 blank. Send a freshly numbered 104-page proof so I can compare it with the approved original.
+
+For your own book, open the [Google Sheets page map](https://docs.google.com/spreadsheets/d/1xYIScGUqqjh1wmU4nvY2laBMM0-4pK4HApD1OGl5HHE/edit) and find drawing 13 on **Proof map**. The example filenames are placeholders. Copy the sheet before entering your own. Use section 04 of the [Notion proof checklist](https://spurious-toothpaste-4f7.notion.site/Paperback-Proof-Review-1ef9520996d082f08b77814cf03152d8) to track the correction through the next return. Both templates are optional.
+
+</details>
+
 ## Practice with a missing edit, a replacement and a swap
 
 This second exercise uses a different book of letter puzzles. Count the four opening pages and every blank back. Leave the cover out. Only physical page **29** may change. Save [A-baseline.pdf](https://pyoji.com/tools/revision-lab-a), [B-planned.pdf](https://pyoji.com/tools/revision-lab-b) and [C-returned.pdf](https://pyoji.com/tools/revision-lab-c) beside `compare.py`. All three have 104 pages.
