@@ -77,3 +77,9 @@ Start a fresh page map. For an 8.5 × 11 inch paperback with black ink on white 
 | 74 | 152 | 0.500 in | 0.342304 in | 17.592304 in |
 
 The cover grows by just 0.004504 inches. The minimum inside margin grows by 0.125 inches, affecting earlier drawings too. Review every page next to the spine and [recalculate the wrap](https://pyoji.com/tools/kdp-cover-mismatch#margin-lab). Confirm [KDP margins](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6) and [cover dimensions](https://kdp.amazon.com/en_US/help/topic/G201953020) against the [current template](https://kdp.amazon.com/cover-calculator) for the final book.
+
+### Using the calculator
+
+The [Pyoji cover calculator](https://pyoji.com/tools/kdp-cover-mismatch) is a free, proprietary web app. You can compare two editions and download an SVG guide in your browser without an account or purchase. To reproduce the table, choose **73 to 74 drawings** and keep the four opening pages.
+
+The [offline kit](https://pyoji.com/print-study/pyoji-revision-kit.zip) includes the shared calculation module, `print-specs.mjs`. The web app itself has no published open-source license. This repository contains the separate PDF comparison exercise.
