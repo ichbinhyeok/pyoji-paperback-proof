@@ -33,3 +33,36 @@ The second command should exit **1** with the following result.
 Check this independently in a PDF viewer. Open both files side by side at physical pages 29 and 31 and compare the two drawings. Check the blank reverses at 30 and 32. As a control, run `python -B compare.py none --pdf original.pdf original.pdf`. Expect exit **0** and no changed pages.
 
 The script compares visible page geometry, rotation and default RGB renderings at 72 dpi. Small marks, metadata changes and print problems may escape detection. A matching list cannot confirm that the artist made the requested edit. Inspect each change and the physical proof before approving a revision.
+
+## Practice with a missing edit, a replacement and a swap
+
+This second exercise uses a different book of letter puzzles. Count the four opening pages and every blank back. Leave the cover out. Only physical page **29** may change. Save [A-baseline.pdf](https://pyoji.com/tools/revision-lab-a), [B-planned.pdf](https://pyoji.com/tools/revision-lab-b) and [C-returned.pdf](https://pyoji.com/tools/revision-lab-c) beside `compare.py`. All three have 104 pages.
+
+Run each command separately with the renderer installed. The first and last deliberately exit with 1.
+
+```sh
+python -B compare.py 29 --pdf A-baseline.pdf A-baseline.pdf
+python -B compare.py 29 --pdf A-baseline.pdf B-planned.pdf
+python -B compare.py 29 --pdf A-baseline.pdf C-returned.pdf
+```
+
+| Pair | Changed pages | What to tell the illustrator |
+| --- | --- | --- |
+| A and A | None | Page 29 still asks for Z. Please send the requested edit. |
+| A and B | 29 | Page 29 now asks for F. Check column 3 in rows 1 and 5 for the two matches. |
+| A and C | 29 and 31 | Page 29 now asks for E. The Z puzzle moved to 31. Please restore the order and send a new proof. |
+
+To verify the swap yourself, open A and C side by side. Match A29 to C31 and A31 to C29. Pages 30 and 32 should stay blank. The script above reports positions, so the swap needs that extra check.
+
+For a second implementation, [download the practice kit](https://pyoji.com/tools/revision-lab-kit), extract it and inspect `verify_examples.py`. Run `python -B verify_examples.py` in its folder with PyMuPDF installed. It checks the swapped pages in grayscale and verifies the numbers below. You can also [compare the PDFs in a browser](https://pyoji.com/tools/compare-kdp-pdfs#revision-lab). Keep A as the approved file when you check the next return.
+
+## If a new drawing adds two pages
+
+Start a fresh page map. For an 8.5 × 11 inch paperback with black ink on white paper, four opening pages and one blank back per drawing, the page count is `4 + 2 × drawings`. The full cover includes two 8.5 inch panels, two 0.125 inch bleeds and a spine of `pages × 0.002252` inches.
+
+| Drawings | Pages | Minimum inside margin | Spine | Full cover width |
+| ---: | ---: | ---: | ---: | ---: |
+| 73 | 150 | 0.375 in | 0.337800 in | 17.587800 in |
+| 74 | 152 | 0.500 in | 0.342304 in | 17.592304 in |
+
+The cover grows by just 0.004504 inches. The minimum inside margin grows by 0.125 inches, affecting earlier drawings too. Review every page next to the spine and [recalculate the wrap](https://pyoji.com/tools/kdp-cover-mismatch#margin-lab). Confirm [KDP margins](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6) and [cover dimensions](https://kdp.amazon.com/en_US/help/topic/G201953020) against the [current template](https://kdp.amazon.com/cover-calculator) for the final book.
