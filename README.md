@@ -1,5 +1,7 @@
 # One requested correction, two changed pages
 
+Making a square picture book? [Find the one wrong page in a 24-page Canva-style PDF](square-picture-book/README.md) with two practice files.
+
 An illustrator was asked to revise drawing 13. Four opening pages and a blank back after each of 50 drawings put that illustration on physical PDF page 29. The returned file still has 104 pages. How do you catch a second change?
 
 I make Pyoji, which hosts the two synthetic practice PDFs below. This exercise runs locally. The script does not connect to a service. Keep private artwork and file paths out of public issues.
