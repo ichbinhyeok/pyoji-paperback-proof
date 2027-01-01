@@ -21,4 +21,6 @@ Page 7 in the mixed file measures 612 × 612 points. It has no extra paper. The 
 
 These marked sheets are for practice only. Keep your manuscript private. Do not upload these examples to KDP or post your book in an issue.
 
-I make Pyoji. You can [inspect your own PDF in the browser](https://pyoji.com/tools/kdp-pdf-checker?utm_source=github&utm_campaign=square24#work) or [map a story to 24 or 32 pages](https://pyoji.com/guides/picture-book-layout?utm_source=github&utm_campaign=square24#templates). Always check the final book in Print Previewer.
+I make Pyoji. For the exercise, set **8.5 × 8.5 inches**, **24 pages**, **Premium color** and tick **Interior artwork needs bleed**. Choose the interior PDF. Check the reported page sizes only. The colored bands intentionally reach the edges. Switch back to your own print settings before checking your manuscript.
+
+You can [inspect your own PDF in the browser](https://pyoji.com/tools/kdp-pdf-checker?utm_source=github&utm_campaign=square24#work) or [map a story to 24 or 32 pages](https://pyoji.com/guides/picture-book-layout?utm_source=github&utm_campaign=square24#templates). Always check the final book in Print Previewer.
