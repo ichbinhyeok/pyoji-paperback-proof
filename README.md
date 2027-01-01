@@ -88,6 +88,21 @@ The [Pyoji cover calculator](https://pyoji.com/tools/kdp-cover-mismatch) is a fr
 
 The [offline kit](https://pyoji.com/print-study/pyoji-revision-kit.zip) includes the shared calculation module, `print-specs.mjs`. The web app itself has no published open-source license. This repository contains the separate PDF comparison exercise.
 
+## Did the two halves of each picture land on facing pages?
+
+A printer can return all 32 pages at the right size while splitting every scene across a page turn. Try the [local spread check](facing_pages.py) with Python 3.10+ and PyMuPDF installed.
+
+```sh
+python facing_pages.py --demo
+python facing_pages.py source.pdf interior.pdf > report.json
+```
+
+The demo builds two 32-page interiors in memory. With the closing page at the end, all 15 pairs face each other. Moving it to position 2 puts scene 1 on pages 3 and 4, opposite sides of one leaf. All 15 pairs now fail.
+
+Use an interior without the cover, in left-to-right reading order. The source must have a single opening page, double-width spreads with an exact center split, then a single closing page. Both files must use matching heights and an integer single-page width in PDF points. No rotation, imposition or extra inner bleed. Keep both files on your device.
+
+Check **all_in_order** as well as **not_facing**. A pair can move together. Repeated or edited images can yield unresolved matches. The tool compares exact 72 dpi RGB renders, so it cannot verify fine print, predict binding loss or identify an author's intent. Inspect the center of each picture separately. [See how to lay out a picture book](https://pyoji.com/guides/picture-book-layout?utm_source=github&utm_medium=readme&utm_campaign=facing32) or [check PDF dimensions](https://pyoji.com/tools/kdp-pdf-checker?utm_source=github&utm_medium=readme&utm_campaign=facing32#work). The web size check is separate from this local pairing test.
+
 ## Same cover width, 50 drawings on different pages
 
 I make Pyoji. Run this second arithmetic exercise without uploading any artwork.
