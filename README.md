@@ -1,5 +1,7 @@
 # One requested correction, two changed pages
 
+**Working from a folder of PNGs?** [Download the coloring book practice set](https://github.com/ichbinhyeok/pyoji-paperback-proof/releases/tag/drawing-proof-v1.0.0). Find the duplicate and the blank among 52 files, then trace drawing 13 to its printed page. The ZIP includes a reference proof, a page map and an optional offline checker. [Try the same example in Pyoji](https://pyoji.com/coloring-book-maker?utm_source=github&utm_medium=readme&utm_campaign=drawing52#drawing-example).
+
 Making a square picture book? [Find the one wrong page in a 24-page Canva-style PDF](square-picture-book/README.md) with two practice files.
 
 An illustrator was asked to revise drawing 13. Four opening pages and a blank back after each of 50 drawings put that illustration on physical PDF page 29. The returned file still has 104 pages. How do you catch a second change?
