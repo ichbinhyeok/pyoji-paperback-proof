@@ -24,3 +24,7 @@ These marked sheets are for practice only. Keep your manuscript private. Do not 
 I make Pyoji. For the exercise, set **8.5 × 8.5 inches**, **24 pages**, **Premium color** and tick **Interior artwork needs bleed**. Choose the interior PDF. Check the reported page sizes only. The colored bands intentionally reach the edges. Switch back to your own print settings before checking your manuscript.
 
 You can [inspect your own PDF in the browser](https://pyoji.com/tools/kdp-pdf-checker?utm_source=github&utm_campaign=square24#work) or [map a story to 24 or 32 pages](https://pyoji.com/guides/picture-book-layout?utm_source=github&utm_campaign=square24#templates). Always check the final book in Print Previewer.
+
+## A different error: every page is too wide
+
+[Download the one-page handout](canva-square-bleed.pdf) or [open the two oversize and corrected samples in the browser](https://pyoji.com/tools/kdp-pdf-checker?utm_source=github&utm_medium=guide&utm_campaign=square_bleed#print-practice). Both sample interiors are 24 pages and 630 points tall. The oversize file is 630 points wide. The corrected file is 621 points wide. Only the outside edge needs the extra 9 points of width.
